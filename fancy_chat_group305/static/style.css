@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#0b0b0b;color:white;min-height:100vh;}
+.border{position:fixed;top:0;width:8px;height:100vh;background:red;}
+.left{left:0;} .right{right:0;}
+.center-box{display:flex;justify-content:center;align-items:center;height:100vh;}
+.box{background:#111;padding:40px;width:360px;border-radius:12px;box-shadow:0 0 50px rgba(255,0,0,.6);animation:fade 1s;text-align:center;}
+@keyframes fade{from{opacity:0;transform:translateY(20px);}to{opacity:1;}}
+input,button{width:100%;padding:12px;margin-top:12px;border:none;border-radius:8px;outline:none;}
+input{background:#222;color:white;}
+button{background:red;color:white;cursor:pointer;transition:0.3s;}
+button:hover{background:darkred;}
+.error{color:#ff4d4d;margin:5px 0;font-size:14px;}
+.sidebar{position:fixed;left:-220px;top:0;width:220px;height:100%;background:#111;transition:.3s;padding-top:60px;z-index:10;}
+.sidebar a{display:block;padding:15px;color:white;text-decoration:none;transition:.2s;}
+.sidebar a:hover{background:red;}
+.menu{font-size:30px;cursor:pointer;margin:10px;}
+.chat-box{padding:60px 20px;height:calc(100vh-60px);overflow-y:auto;}
+.message{margin:10px 0;padding:10px 14px;border-radius:12px;display:inline-block;background:#222;animation:msgfade 0.3s;transition:0.3s;}
+.message .user{font-weight:bold;margin-right:5px;}
+@keyframes msgfade{from{opacity:0;transform:translateY(10px);}to{opacity:1;}}
+#chat-input{background:#222;border-radius:8px;padding:10px;color:white;}
+#messages{display:flex;flex-direction:column;}
+form{display:flex;gap:10px;margin-top:10px;}

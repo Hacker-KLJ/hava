@@ -1,0 +1,16 @@
+<body>
+<div class="border left"></div><div class="border right"></div>
+<div class="center-box">
+<div class="box">
+<h1 style="color:red;margin-bottom:20px;">Group 305</h1>
+<h2 style="color:red">تسجيل دخول</h2>
+<form method="POST">
+<input name="username" placeholder="Username" required>
+<input type="password" name="password" placeholder="Password" required>
+<button>دخول</button>
+</form>
+<p>لا تملك حساب؟ <a href="/register">سجل الآن</a></p>
+{% if error %}<p class="error">{{error}}</p>{% endif %}
+</div>
+</div>
+</body>

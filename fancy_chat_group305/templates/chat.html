@@ -1,0 +1,24 @@
+<body>
+<div class="border left"></div><div class="border right"></div>
+<div class="menu" onclick="toggle()">☰</div>
+<div class="sidebar" id="side">
+<a href="/chat">الدردشة</a>
+<a href="/profile">الملف الشخصي</a>
+<a href="/logout">تسجيل خروج</a>
+</div>
+<div class="chat-box">
+<h1 style="color:red;margin-bottom:10px;">Group 305</h1>
+<div id="messages">{% for m in messages %}
+<div class="message" style="border-left:4px solid {{m.color}};"><span class="user" style="color:{{m.color}}">{{m.username}}</span>: {{m.text}}</div>
+{% endfor %}</div>
+<form id="chat-form">
+<input id="chat-input" placeholder="اكتب رسالة..." autocomplete="off">
+<button>إرسال</button>
+</form>
+</div>
+<script src="https://cdn.socket.io/4.5.4/socket.io.min.js"></script>
+<script src="/static/chat.js"></script>
+<script>
+function toggle(){let s=document.getElementById("side");s.style.left=s.style.left=="0px"?"-220px":"0px";}
+</script>
+</body>
